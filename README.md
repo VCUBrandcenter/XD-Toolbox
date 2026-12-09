@@ -54,7 +54,6 @@ Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what y
 - [Designer News](https://designernews.co/) - Feed of the latest news in UX Design, with upvoting!
 - [Creative Applications](https://www.creativeapplications.net/) - A great resource to see the latest in digital art.
 - [Behance](https://www.behance.net/) - When you need some inspiration, never hurts to check out other peoples work. Lots of spec work here when you search by brand.
-- [Spotify Musical Cities](https://spotifymaps.github.io/musicalcities/) - Hear the music of your audience's city (a legacy Spotify project with older data). For current listening and Gen Z culture trends, see Spotify's [Culture Next](https://ads.spotify.com/en-US/culture-next/) report.
 - [Awwwards](https://www.awwwards.com/websites/) - Great site to see inspiring sites, and see example organized by page type or UI examples. Also great to search for possible production partners.
 
 ### Resources
@@ -62,6 +61,7 @@ Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what y
 - [Pew Research Center](https://www.pewresearch.org/) - Free, nonpartisan data and reports on how people use technology, social media and AI, plus wider consumer and cultural trends.
 - [Think With Google](https://business.google.com/us/think/) - Google's marketing research, consumer insights and trend articles to help with digital thinking and marketing.
 - [Google Trends](https://trends.google.com/trends/) - Explore what people are searching for by topic, region and time to find audience interests and cultural moments.
+- [Spotify Culture Next](https://ads.spotify.com/en-US/culture-next/) - Spotify's annual report on Gen Z and millennial listening, culture and trends.
 - [Nielsen Top 10s](https://www.nielsen.com/data-center/top-ten/) - Nielsen's weekly lists of what Americans are streaming and watching, plus top advertisers and most-anticipated video games.
 
 ### Interviewing
@@ -192,5 +192,4 @@ Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what y
 
 ### Job Search
 - [Huntr](https://huntr.co/) - Job application tracker with a browser extension that saves listings from LinkedIn, Indeed and others, plus AI resume tailoring. (Freemium)
-- [Working Not Working](https://workingnotworking.com/) - Curated community and job board for creative talent at agencies and brands. (Freemium)
 - [Dribbble Jobs](https://dribbble.com/jobs) - Job board for product, UX and visual design roles.

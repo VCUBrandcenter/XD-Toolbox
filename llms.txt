@@ -2,7 +2,7 @@
 
 > A curated, human-maintained list of tools and resources for experience design (XD), UX research, strategy, prototyping and advertising, organized by the Lean UX stages Research, Strategy, Design and Evaluate. Maintained for VCU Brandcenter students.
 
-There are 80 resources. Links were last checked in December 2026. Tools that are not free are marked (Paid) or (Freemium). Each entry reads: `[Name](url): description`. The human-readable, searchable version is at https://vcubrandcenter.github.io/XD-Toolbox/ and the source is README.md in https://github.com/VCUBrandcenter/XD-Toolbox.
+There are 79 resources. Links were last checked in December 2026. Tools that are not free are marked (Paid) or (Freemium). Each entry reads: `[Name](url): description`. The human-readable, searchable version is at https://vcubrandcenter.github.io/XD-Toolbox/ and the source is README.md in https://github.com/VCUBrandcenter/XD-Toolbox.
 
 ## Research
 
@@ -17,7 +17,6 @@ Dive deep and learn more about your problem
 - [Designer News](https://designernews.co/): Feed of the latest news in UX Design, with upvoting!
 - [Creative Applications](https://www.creativeapplications.net/): A great resource to see the latest in digital art.
 - [Behance](https://www.behance.net/): When you need some inspiration, never hurts to check out other peoples work. Lots of spec work here when you search by brand.
-- [Spotify Musical Cities](https://spotifymaps.github.io/musicalcities/): Hear the music of your audience's city (a legacy Spotify project with older data). For current listening and Gen Z culture trends, see Spotify's Culture Next (https://ads.spotify.com/en-US/culture-next/) report.
 - [Awwwards](https://www.awwwards.com/websites/): Great site to see inspiring sites, and see example organized by page type or UI examples. Also great to search for possible production partners.
 
 ### Resources
@@ -26,6 +25,7 @@ Dive deep and learn more about your problem
 - [Pew Research Center](https://www.pewresearch.org/): Free, nonpartisan data and reports on how people use technology, social media and AI, plus wider consumer and cultural trends.
 - [Think With Google](https://business.google.com/us/think/): Google's marketing research, consumer insights and trend articles to help with digital thinking and marketing.
 - [Google Trends](https://trends.google.com/trends/): Explore what people are searching for by topic, region and time to find audience interests and cultural moments.
+- [Spotify Culture Next](https://ads.spotify.com/en-US/culture-next/): Spotify's annual report on Gen Z and millennial listening, culture and trends.
 - [Nielsen Top 10s](https://www.nielsen.com/data-center/top-ten/): Nielsen's weekly lists of what Americans are streaming and watching, plus top advertisers and most-anticipated video games.
 
 ### Interviewing
@@ -186,7 +186,6 @@ Tools to help you track and report on your campaigns
 - [AMA Marketing Definitions](https://www.ama.org/topics/marketing-definition/): The American Marketing Association's glossary of marketing and advertising terms. (Extras / Industry Info)
 - [Nielsen Norman Group Articles](https://www.nngroup.com/articles/): Free, research-based articles on UX best practices. (Extras / Industry Info)
 - [Huntr](https://huntr.co/): Job application tracker with a browser extension that saves listings from LinkedIn, Indeed and others, plus AI resume tailoring. (Freemium) (Extras / Job Search)
-- [Working Not Working](https://workingnotworking.com/): Curated community and job board for creative talent at agencies and brands. (Freemium) (Extras / Job Search)
 - [Dribbble Jobs](https://dribbble.com/jobs): Job board for product, UX and visual design roles. (Extras / Job Search)
 - [README source](https://raw.githubusercontent.com/VCUBrandcenter/XD-Toolbox/master/README.md): Raw markdown of the full list
 - [Contribution guidelines](https://github.com/VCUBrandcenter/XD-Toolbox/blob/master/CONTRIBUTING.md): How to suggest or remove a resource
