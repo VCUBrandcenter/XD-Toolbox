@@ -134,7 +134,7 @@ Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what y
 ### Social Web
 *Websites for making social media comps*
 - [Ad Mocker](https://admocker.com/) - Quickly create realistic ad previews for Facebook, Instagram, Google, and other platforms. (Freemium)
-- [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - Preview image, video, and carousel ad mockups in your browser.
+- [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - Preview a Facebook feed image ad and download it as a PNG.
 - [Landscape](https://sproutsocial.com/landscape/) - Image resizer for social media. Export for multiple platforms in one click.
 - [Headliner](https://www.headliner.app/) - Turn audio and video clips into captioned, animated social videos; great for podcast promos. (Freemium)
 
