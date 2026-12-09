@@ -1,1 +1,16 @@
-theme: jekyll-theme-minimal
+title: XD Toolbox
+tagline: Tools for every stage of experience design
+description: A curated, regularly checked list of tools and resources for UX research, strategy, prototyping and advertising, organized by the Lean UX process.
+url: https://vcubrandcenter.github.io
+baseurl: /XD-Toolbox
+lang: en-US
+logo: /assets/img/og.png
+twitter:
+  card: summary_large_image
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+kramdown:
+  auto_ids: true
