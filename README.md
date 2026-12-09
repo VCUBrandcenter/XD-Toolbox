@@ -149,6 +149,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) for 
 *Websites for making social media comps*
 
 - [Ad Mocker](https://admocker.com/) - Quickly create fake ads for social platforms.
+- [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - Preview image, video, and carousel ad mockups in your browser.
 - [Landscape](http://sproutsocial.com/landscape) - Image resizer for social media. Export for multiple platforms in one click.
 - [Headliner](https://www.headliner.app/) - Great free site for automatically adding animated captions to audio clips and video.
 
