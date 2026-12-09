@@ -9,6 +9,15 @@
   var countEl = document.getElementById('count');
   var emptyEl = document.getElementById('empty');
   var themeBtn = document.getElementById('theme-toggle');
+
+  /* Open every link in a new tab, except in-page anchors and the home link. */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+    var href = a.getAttribute('href');
+    if (href.charAt(0) === '#' || a.classList.contains('brand') || a.classList.contains('skip')) return;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+  });
+
   if (!main || !input) return;
 
   var norm = function (s) {
