@@ -1,0 +1,30 @@
+name: Sync site and llms.txt from README
+
+on:
+  push:
+    branches: [master]
+    paths: [README.md, scripts/build_site.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/build_site.py
+      - name: Commit regenerated files
+        run: |
+          if git diff --quiet -- docs/index.md docs/llms.txt llms.txt; then
+            echo "Already in sync."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.md docs/llms.txt llms.txt
+          git commit -m "Sync site and llms.txt from README"
+          git push

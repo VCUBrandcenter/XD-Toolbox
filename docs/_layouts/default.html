@@ -1,104 +1,80 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="alternate" type="text/plain" href="{{ '/llms.txt' | relative_url }}" title="LLM-readable index (llms.txt)">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <script>
+    /* Apply the saved theme before first paint so there is no flash. */
+    try { var t = localStorage.getItem('xd-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="{{ '/assets/js/app.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-{% seo %}
-    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    <!--[if lt IE 9]>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-    <![endif]-->
-    <script src="assets/js/search.js"></script>
-  </head>
-  <body>
-    <div class="wrapper">
-      <header>
-        <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-
-        {% if site.logo %}
-          <img src="{{site.logo | relative_url}}" alt="Logo" />
-        {% endif %}
-
-        <p>{{ site.description | default: site.github.project_tagline }}</p>
-
-        {% if site.github.is_project_page %}
-        <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
-        {% endif %}
-
-        <input type="text" id="mySearch" onkeyup="myFunction()" placeholder="Search.." title="Type in a category">
-
-          <ul id="myMenu">
-            <li><a href="#inspiration">Research</a></li>
-            <li><a href="#ideation-exercises">Strategy</a></li>
-            <li><a href="#prototyping-resources">Design</a></li>
-            <li><a href="#ux-standards">Evaluate</a></li>
-            <li><a href="#industry-info">Extras</a></li>
-          </ul>
-
-        {% if site.github.is_user_page %}
-        <p class="view"><a href="{{ site.github.owner_url }}">View My GitHub Profile</a></p>
-        {% endif %}
-
-        {% if site.show_downloads %}
-        <ul class="downloads">
-          <li><a href="{{ site.github.zip_url }}">Download <strong>ZIP File</strong></a></li>
-          <li><a href="{{ site.github.tar_url }}">Download <strong>TAR Ball</strong></a></li>
-          <li><a href="{{ site.github.repository_url }}">View On <strong>GitHub</strong></a></li>
-        </ul>
-        {% endif %}
-      </header>
-      <section>
-
-      {{ content }}
-
-      </section>
-      <footer>
-        {% if site.github.is_project_page %}
-        <p>This project is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
-        {% endif %}
-        <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
-      </footer>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-mark" aria-hidden="true">XD</span>
+        <span>Toolbox</span>
+      </a>
+      <nav class="head-nav" aria-label="Site">
+        <a href="{{ site.github.repository_url }}/blob/master/CONTRIBUTING.md">Contribute</a>
+        <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a>
+        <a href="{{ site.github.repository_url }}">GitHub</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
+        </button>
+      </nav>
     </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
-    {% if site.google_analytics %}
-    <script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-      ga('create', '{{ site.google_analytics }}', 'auto');
-      ga('send', 'pageview');
-    </script>
-    {% endif %}
-    <!-- Start of Async Drift Code -->
-    <script>
-    "use strict";
+  </header>
 
-    !function() {
-      var t = window.driftt = window.drift = window.driftt || [];
-      if (!t.init) {
-        if (t.invoked) return void (window.console && console.error && console.error("Drift snippet included twice."));
-        t.invoked = !0, t.methods = [ "identify", "config", "track", "reset", "debug", "show", "ping", "page", "hide", "off", "on" ],
-        t.factory = function(e) {
-          return function() {
-            var n = Array.prototype.slice.call(arguments);
-            return n.unshift(e), t.push(n), t;
-          };
-        }, t.methods.forEach(function(e) {
-          t[e] = t.factory(e);
-        }), t.load = function(t) {
-          var e = 3e5, n = Math.ceil(new Date() / e) * e, o = document.createElement("script");
-          o.type = "text/javascript", o.async = !0, o.crossorigin = "anonymous", o.src = "https://js.driftt.com/include/" + n + "/" + t + ".js";
-          var i = document.getElementsByTagName("script")[0];
-          i.parentNode.insertBefore(o, i);
-        };
-      }
-    }();
-    drift.SNIPPET_VERSION = '0.3.1';
-    drift.load('n6eudkswg6gz');
-    </script>
-    <!-- End of Async Drift Code -->
-  </body>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{{ site.tagline }}</h1>
+      <p class="lede">{{ site.description }}</p>
+      <ol class="stages" aria-label="Lean UX stages">
+        <li><strong>Research</strong> Learn about the problem</li>
+        <li><strong>Strategy</strong> Shape the solution</li>
+        <li><strong>Design</strong> Build the MVP</li>
+        <li><strong>Evaluate</strong> Measure what you built</li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="toolbar" role="search">
+    <div class="wrap toolbar-row">
+      <div class="search">
+        <label for="q" class="sr-only">Filter resources</label>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.9 10.6l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg>
+        <input id="q" type="search" placeholder="Search tools, e.g. mockup, figma, free" autocomplete="off" spellcheck="false">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Filter by stage" id="chips"></div>
+      <p id="count" class="count" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <main id="main" class="wrap content" tabindex="-1">
+    {{ content }}
+    <div id="empty" class="empty" hidden>
+      <p>Nothing matches that search.</p>
+      <p><button type="button" id="clear" class="btn">Clear filters</button>
+        <a class="btn ghost" href="{{ site.github.repository_url }}/issues/new?title=Suggest%20a%20resource">Suggest a resource</a></p>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <p>Maintained by <a href="{{ site.github.owner_url }}">VCU Brandcenter</a> and <a href="{{ site.github.repository_url }}/graphs/contributors">contributors</a>. Links last checked December 2026.</p>
+      <p><a href="{{ site.github.repository_url }}/blob/master/CONTRIBUTING.md">Suggest a link</a> · <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a> · <a href="{{ site.github.repository_url }}/blob/master/LICENSE.txt">License</a></p>
+    </div>
+  </footer>
+</body>
 </html>
