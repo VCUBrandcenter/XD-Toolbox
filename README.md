@@ -8,7 +8,7 @@ The toolbox follows the Lean UX model: jump in at whichever stage of the process
 
 ### Contributing
 
-Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what you're adding isn't already listed. Paid tools are marked **(Paid)** and free tools with paid tiers are marked **(Freemium)**. Thanks to all [contributors](https://github.com/VCUBrandcenter/xd-toolbox/graphs/contributors). You're __awesome__!
+Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what you're adding isn't already listed. No self-promotion: please don't submit tools you own, work for or are paid by. Paid tools are marked **(Paid)** and free tools with paid tiers are marked **(Freemium)**. Thanks to all [contributors](https://github.com/VCUBrandcenter/xd-toolbox/graphs/contributors). You're __awesome__!
 
 ## Contents
 ### Research
