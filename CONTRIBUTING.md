@@ -1,5 +1,13 @@
 # Contribution Guidelines
 
+## No self-promotion
+
+This list is curated by the people who use the tools, not the people who make them. **We don't accept pull requests that add a tool, site or resource you own, work for, are paid by, or otherwise benefit from.** Such pull requests will be closed, even if the tool is free and you disclose the connection.
+
+If you make something you think belongs here, open an issue describing it. A maintainer may add it if it fits, but please don't add it yourself.
+
+## Adding and removing links
+
 - **To add to the list:** Submit a pull request
 - **To remove from the list:** Open an issue
 
@@ -9,7 +17,6 @@ To be added to the list, the link should meet the following criteria:
 - If not free, needs to be marked as such: end the description with **(Paid)**, or **(Freemium)** for free tools with paid tiers
 - If not royalty free, needs to be marked as such
 - Links should use `https://` and point to the canonical page
-- If you work for or own the tool you're adding, say so in the pull request
 
 If an item on the list no longer meets the above criteria, open an issue to have it be removed.
 
