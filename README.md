@@ -137,6 +137,7 @@ Read the [contribution guidelines](CONTRIBUTING.md) first, and check that what y
 - [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - Preview image, video, and carousel ad mockups in your browser.
 - [Landscape](https://sproutsocial.com/landscape/) - Image resizer for social media. Export for multiple platforms in one click.
 - [Headliner](https://www.headliner.app/) - Turn audio and video clips into captioned, animated social videos; great for podcast promos. (Freemium)
+- [Audio Visualizer Online](https://audiovisualizeronline.com/podcast-audiogram-maker) - Turn podcast audio and .srt captions into animated 9:16 or 1:1 social audiograms offline in your browser with no watermark or signup.
 
 ### In-situ Mockup Files
 *Put your app comps into hardware and real-world environments, editing locally*
